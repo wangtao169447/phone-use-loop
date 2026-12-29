@@ -44,8 +44,8 @@ h1{font-size:clamp(43px,4.55vw,65px);line-height:1.07}html[lang=zh-CN] h1{font-s
 <section class="grid hero">
 <div>
 <div class="k"><span class="en">Mobile agent / Interactive preview</span><span class="zh">移动 Agent　/　交互预览</span></div>
-<h1><span class="en">It overshot. Can it fix the drag before letting go?</span><span class="zh">方块拖过头了。<br>松手前还能救回来吗？</span></h1>
-<p class="intro"><span class="en">Watch the third block, in green. The agent sees it cross the target, reverses direction and checks the landing. All in one touch.</span><span class="zh">看绿色的第三块。它越过目标线后，Agent 还按着屏幕，反向调了一次。松手后，再看三帧确认方块落在哪儿。</span></p>
+<h1><span class="en">The block went too far. Now what?</span><span class="zh">方块拖过头了。<br>松手前能调回吗？</span></h1>
+<p class="intro"><span class="en">Watch the green block. The agent sees it cross the target, reverses direction and checks the landing. All in one touch.</span><span class="zh">看第三块。绿色方块越过目标线，Agent 保持按压，反向微调。松手后，再用三帧画面核对落点。</span></p>
 <button class="primary" data-time="7.5"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0L16 8 2 16Z"/></svg><span class="en">See the correction</span><span class="zh">看第三块纠偏</span></button>
 <button class="full" data-time="0"><span class="en">Full 30s film</span><span class="zh">完整主片 30 秒</span></button>
 </div>
@@ -141,10 +141,10 @@ function cue(t,play){
 document.querySelectorAll('[data-time]').forEach(btn=>btn.onclick=()=>cue(Number(btn.dataset.time),true))
 demo.ontimeupdate=()=>document.querySelectorAll('.strip button').forEach((b,i)=>b.setAttribute('aria-current',String((demo.currentTime>=15?2:demo.currentTime>=7.5?1:0)===i)))
 const notes=[
-  ['+27',9.25,'There is still a gap. The agent keeps the finger down and moves the block closer.','方块还差一段距离。Agent 保持按压，把它继续往目标线移动。'],
-  ['−8',10.4,'The error changed sign. The block crossed the target. The agent kept holding and moved back.','误差从正变负，方块已经越过目标。Agent 保持按压，反向微调。'],
-  ['+2',11.9,'The reversal brought the block within two pixels. The agent takes another look before releasing.','反向微调后只差两像素。先保持不动，再读一次画面。'],
-  ['+2',13.15,'Two consecutive readings agree. The agent releases, then checks three new frames to verify the placement.','连续两次读数一致。Agent 松手，再取三帧确认落点。']
+  ['+27',10.4,'There is still a gap. The agent keeps the finger down and moves the block closer.','方块还差一段距离。Agent 保持按压，把它继续往目标线移动。'],
+  ['−8',11.6,'The error changed sign. The block crossed the target. The agent kept holding and moved back.','误差从正变负，方块已经越过目标。Agent 保持按压，反向微调。'],
+  ['+2',12.55,'The reversal brought the block within two pixels. The agent takes another look before releasing.','反向微调后只差两像素。先保持不动，再读一次画面。'],
+  ['+2',13.35,'Two consecutive readings agree. The agent releases, then checks three new frames to verify the placement.','连续两次读数一致。Agent 松手，再取三帧确认落点。']
 ]
 const points=[...document.querySelectorAll('#points button')],marks=[...document.querySelectorAll('.samples g')]
 let choice=1
