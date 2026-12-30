@@ -1,5 +1,7 @@
 # Phone Use Loop · Real-time Computer Use for Mobile.
 
+[官网与真机视频](https://wangtao169447.github.io/phone-use-loop/) · [下载 RC8 与校验文件](https://github.com/wangtao169447/phone-use-loop/releases/tag/v0.1.0-rc.8)
+
 让 AI 像人一样操作手机，边看、边做、边纠错。
 
 [English](README.md) · [30s](Loop-30.mp4) · [手机 Agent 拖过头了，松手前能改吗？](feedback.zh-CN.md)

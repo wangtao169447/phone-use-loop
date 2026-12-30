@@ -1,5 +1,7 @@
 # Phone Use Loop · Real-time Computer Use for Mobile.
 
+[Website and demos](https://wangtao169447.github.io/phone-use-loop/en.html) · [Download RC8 and checksums](https://github.com/wangtao169447/phone-use-loop/releases/tag/v0.1.0-rc.8)
+
 See. Act. Correct.
 
 [中文](README.zh-CN.md) · [30s](Loop-30.mp4) · [Can a phone agent correct a drag before release?](feedback.md)
